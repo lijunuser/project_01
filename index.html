@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>贪吃蛇</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <section class="score-panel" aria-label="游戏状态">
+        <div>
+          <p class="eyebrow">Snake Arcade</p>
+          <h1>贪吃蛇</h1>
+        </div>
+        <div class="stats" aria-live="polite">
+          <div class="stat">
+            <span>分数</span>
+            <strong id="score">0</strong>
+          </div>
+          <div class="stat">
+            <span>最高</span>
+            <strong id="best">0</strong>
+          </div>
+          <div class="stat">
+            <span>速度</span>
+            <strong id="level">1</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="board-wrap" aria-label="贪吃蛇游戏区域">
+        <canvas id="board" width="480" height="480"></canvas>
+        <div id="overlay" class="overlay">
+          <strong>按空格开始</strong>
+          <span>方向键或 WASD 移动</span>
+        </div>
+      </section>
+
+      <section class="controls" aria-label="游戏控制">
+        <button id="start" type="button">开始</button>
+        <button id="pause" type="button">暂停</button>
+        <button id="restart" type="button">重开</button>
+      </section>
+
+      <section class="touch-pad" aria-label="触控方向键">
+        <button class="touch empty" type="button" aria-hidden="true" tabindex="-1"></button>
+        <button class="touch" type="button" data-dir="up" aria-label="向上">↑</button>
+        <button class="touch empty" type="button" aria-hidden="true" tabindex="-1"></button>
+        <button class="touch" type="button" data-dir="left" aria-label="向左">←</button>
+        <button class="touch center" type="button" aria-label="暂停或继续">●</button>
+        <button class="touch" type="button" data-dir="right" aria-label="向右">→</button>
+        <button class="touch empty" type="button" aria-hidden="true" tabindex="-1"></button>
+        <button class="touch" type="button" data-dir="down" aria-label="向下">↓</button>
+        <button class="touch empty" type="button" aria-hidden="true" tabindex="-1"></button>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
